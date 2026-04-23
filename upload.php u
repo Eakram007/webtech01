@@ -1,0 +1,6 @@
+<?php
+$uploadFile =$_FILES["fileup load"];
+
+if ($uploadfile){
+    $uploadDirectory ="../Uploads/
+}
